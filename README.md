@@ -1,22 +1,51 @@
 # NEXO — File Manager for iPhone and iPad
 
-**[Join the public beta on TestFlight](https://testflight.apple.com/join/UrghyqU5)** · Requires iOS 27 or iPadOS 27 or later
+**[Join the public TestFlight beta](https://testflight.apple.com/join/UrghyqU5)** · iOS 27 or iPadOS 27 and later
 
-Browse a folder on your Mac, preview a 4K clip and drag your favorite takes to your iPhone. With NEXO, you can keep both folders open while the files transfer.
+**I believe NEXO is the best file manager ever built for iPhone and iPad.** What makes me say that? The little decisions you make a hundred times a day. Where will this file land if I let go? How much longer will this transfer take? Can I check without leaving the folder?
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./Dark.jpg">
   <img alt="NEXO showing tab previews, active transfers and side-by-side folders on iPhone and iPad" src="./Light.jpg">
 </picture>
 
-*Screenshots show sample files and simulated transfer progress.*
+## One drag, two destinations
 
-## What you can do
+Watch the outline as **Aurora** moves across **Studio**. Hold it over the left side of a row to target a subfolder like **Exports**. Slide right and the outline expands to the entire pane. Release there to put Aurora directly in Studio.
 
-- **Open folders side by side.** Switch between tabs, drag files between panes and open a third pane on iPad in landscape.
-- **Connect to your storage.** Browse local folders, iCloud Drive and external drives alongside SMB, FTP, FTPS, SFTP, WebDAV over HTTPS and Amazon S3.
-- **Keep an eye on transfers.** Tap a file’s progress ring for details, manage several transfers at once and follow progress from the Lock Screen with Live Activities.
-- **Preview media.** Stream video from a server or keep listening in the mini player while you browse.
+![Dragging Aurora over Exports, then sliding right to target Studio](./Drag.gif)
+
+## How’s that transfer going?
+
+| Tap the progress ring | Open Transfers |
+| --- | --- |
+| ![Coastline 4K progress popover in its folder](./Ring.jpg) | ![Three transfers with individual speeds, times and pause buttons](./Transfers.jpg) |
+| Check the source, speed and time remaining right beside the file. | See what’s moving in both directions. Pause one transfer while the others keep going. |
+
+## A view for every folder
+
+<img align="right" width="38%" src="./Options.jpg" alt="View Options showing sorting, hidden files and grid thumbnail size">
+
+A folder of cover art needs big thumbnails. A directory full of project files is easier to scan as a list.
+
+Switch layouts, pinch to resize the grid, change the sort order or reveal hidden files. NEXO remembers your choices for each folder.
+
+<br clear="all">
+
+## Follow progress from the Lock Screen
+
+![NEXO Live Activity showing the current file, route and progress](./Live.jpg)
+
+The Live Activity shows the file name, destination and progress without opening the app. Here it’s running in Greek, with three transfers in progress.
+
+## What you can connect and do
+
+- **Storage** — On My Device, iCloud Drive and external drives.
+- **Servers** — SMB, FTP, FTPS, SFTP, WebDAV over HTTPS and Amazon S3.
+- **Multitasking** — Keep folders open in tabs, work side by side or open a third pane on iPad in landscape.
+- **Media** — Preview a video on your server before copying it, or listen in the mini player while you browse.
+
+*The demos use sample files and simulated transfer progress.*
 
 ## Try the beta
 
