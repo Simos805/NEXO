@@ -11,9 +11,22 @@
 
 ## One drag, two destinations
 
-Watch the outline as **Aurora** moves across **Studio**. Hold it over the left side of a row to target a subfolder like **Exports**. Slide right and the outline expands to the entire pane. Release there to put Aurora directly in Studio.
+Watch the blue outline as **02 Bloom.png** moves from **Spectrum** into **Studio**. On the right side of the list, the whole pane lights up. Drop there to save the image in Studio. Keep moving left and the outline wraps around **Deliverables**. Release to put the image inside that subfolder.
 
-![Dragging Aurora over Exports, then sliding right to target Studio](./Drag.gif)
+![Dragging Bloom from the grid to the Studio pane and into Deliverables](./Drag.gif)
+
+## Turn your iPhone to work side by side
+
+<p align="center"><img src="./Rotate.gif" width="72%" alt="Turning an iPhone sideways reveals Studio and Spectrum in Split View"></p>
+
+With two tabs open and Split View enabled, rotate to landscape to see both folders. On iPad, you can fit a third folder alongside them.
+
+## Two shortcuts worth knowing
+
+| Peek inside a folder | Look inside a transfer |
+| --- | --- |
+| Long-press the folder **icon** to preview its contents without leaving the list. | Open **Transfers** and tap the arrow beside **Field recordings** to see how each file is progressing. |
+| ![Long press on the Campaigns folder icon](./Peek.gif) | ![Opening Transfers and expanding Field recordings](./Transfers.gif) |
 
 ## How’s that transfer going?
 
@@ -36,9 +49,9 @@ Switch layouts, pinch to resize the grid, change the sort order or reveal hidden
 
 ![NEXO Live Activity showing the current file, route and progress](./Live.jpg)
 
-The Live Activity shows the file name, destination and progress without opening the app. Here it’s running in Greek, with three transfers in progress.
+The Live Activity shows the file name, destination and progress without opening the app.
 
-## What you can connect and do
+## Files, servers and media
 
 - **Storage** — On My Device, iCloud Drive and external drives.
 - **Servers** — SMB, FTP, FTPS, SFTP, WebDAV over HTTPS and Amazon S3.
